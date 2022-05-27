@@ -18,23 +18,8 @@ from IPython import embed
 
 from models.Model import Encoder3DMesh
 from utils.helpers import get_coma_args
-from models.Model4D import EncoderTemporalSequence
+from models.Model4D import EncoderTemporalSequence, ENCODER_ARGS
 from models.EncoderPLModule import CineComaEncoder
-
-ENCODER_ARGS = [
-    "num_features",
-    "n_layers",
-    "n_nodes",
-    "num_conv_filters_enc",
-    "cheb_polynomial_order",
-    "latent_dim_content",
-    "is_variational",
-    "phase_input",
-    "downsample_matrices",
-    "adjacency_matrices",
-    "activation_layers"
-]
-
 
 ###
 def main(config, trainer_args):
